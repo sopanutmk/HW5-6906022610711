@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="css/gridstyle.css">
+</head>
+<body>
+    <header><img src="images/header.jpg" alt="header"></header>
+
+    <div class="page">
+        <h3><a href="index.html">Home</a></h3>
+        <h3><a href="product.html">Products</a></h3>
+    </div>
+
+    <div class="home1">
+        <h1>ยินดีต้อนรับสู่ร้านของเรา</h1>
+        <p>เรามีสินค้าหลากหลายและราคาพิเศษสำหรับคุณ</p>
+        <img src="images/shop.jpg" alt="shop">
+    </div>
+
+    <div class="home2">
+        <h2>ร้านอยู่จังหวัดปราจีน</h2>
+        <p>การเดินทางสดวกเข้าได้สองทาง</p>
+        <img src="images/map.png" alt="map">
+    </div>
+
+    <aside >
+        <h3>สมัครสมาชิก</h3>
+        <form>
+            <label for="fname">ชื่อ</label><br>
+            <input type="text" id="fname" name="fname" placeholder="ชื่อจริง"><br>
+            <label for="lname">นามสกุล</label><br>
+            <input type="text" id="lname" name="lname" placeholder="นามสกุล"><br>
+            <label for="email1">อีเมล</label><br>
+            <input type="email" placeholder="example@domain.com" id="email1"><br>
+            <label for="password">รหัสผ่าน</label><br>
+            <input type="password" pattern="(?=.*[A-Za-z](?=.*\d).{8.}" placeholder="อย่างน้อย 8 ตัวอักษร" id="password" name="password"><br>
+            <label for="checkpassword">ยืนยันรหัสผ่าน</label><br>
+            <input type="password" pattern="(?=.*[A-Za-z](?=.*\d).{8.}" id="checkpassword" name="checkpassword" placeholder="ยืนยันรหัสผ่าน"><br>
+            <label for="number">เบอร์โทรศัพท์</label><br>
+            <input type="tel" pattern="[0-9]" id="number" placeholder="083-xxx-xxxx"><br>
+            <label for="gender">เพศ</label><br>
+            <label for="genderman"><input type="radio" id="genderman" name="gender">ชาย</label><br>
+            <label for="genderwomen"><input type="radio" id="genderwomen" name="gender">หญิง</label><br>
+            <label for="gendernone"><input type="radio" id="gendernone" name="gender">ไม่ระบุ</label><br>
+            <label for="getnews"><input type="checkbox" id="getnews">รับข่าวสาร</label>
+            <label for="getpromotion"><input type="checkbox" id="getpromotion">โปรโมชั่น</label>
+            <label for="geteven"><input type="checkbox" id="geteven">กิจกรรม</label><br>
+            <label for="membertype">ประเภทสมาชิก</label><br>
+            <select name="membertype" id="membertype">
+                <option value="normal">Normal</option>
+                <option value="vip">VIP</option>
+                <option value="premium">Premium</option>
+            </select><br>
+            <label for="agree"><input type="checkbox" id="agree">ยอมรับข้อกำหนดและเงื่อนไข</label><br>
+            <button type="submit">สมัครสมาชิก</button><br>
+            <small class="form-hint">เราจะเก็บข้อมูลของคุณเป็นความลับ</small>
+
+
+
+        </form>
+
+    </aside>
+    
+    <footer>
+        <img src="images/footer.jpg" alt="footer">
+    </footer>
+</body>
+</html>

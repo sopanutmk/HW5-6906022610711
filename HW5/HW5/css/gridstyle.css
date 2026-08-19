@@ -1,0 +1,285 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 5px;
+   
+    font-family: Arial, Tahoma, sans-serif;
+
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 10px;
+
+    grid-template-areas:
+        "header header"
+        "menu menu"
+        "home1 aside"
+        "home2 aside"
+        "footer footer";
+}
+
+
+/* ================= HEADER ================= */
+
+header {
+    grid-area: header;
+    height: 140px;
+
+    border: 2px solid #ddd;
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+header img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* ================= MENU ================= */
+
+.page {
+    grid-area: menu;
+
+    background-color: #7bc6eb;
+    border-radius: 3px;
+
+    padding: 15px 20px;
+}
+
+.page h3 {
+    display: inline;
+    margin: 0 25px 0 0;
+
+    font-size: 16px;
+    font-weight: normal;
+}
+
+.page a {
+    color: black;
+    text-decoration: none;
+}
+
+.page a:hover {
+    text-decoration: underline;
+}
+
+
+/* ================= HOME 1 ================= */
+
+.home1 {
+    grid-area: home1;
+
+    background-color: #7bc6eb;
+    border-radius: 3px;
+
+    padding: 12px;
+}
+
+.home1 h1 {
+    margin: 0 0 15px 0;
+    font-size: 24px;
+}
+
+.home1 p {
+    margin: 0 0 15px 0;
+    font-size: 16px;
+}
+
+
+/* ================= HOME 2 ================= */
+
+.home2 {
+    grid-area: home2;
+
+    background-color: #7bc6eb;
+    border-radius: 3px;
+
+    padding: 12px;
+}
+
+.home2 h2 {
+    margin: 0 0 15px 0;
+    font-size: 22px;
+}
+
+.home2 p {
+    margin: 0 0 15px 0;
+    font-size: 16px;
+}
+
+
+/* ================= รูป HOME ================= */
+
+.home1 img,
+.home2 img {
+    width: 100%;
+    max-width: 520px;
+    height: auto;
+
+    display: block;
+}
+
+
+/* ================= ASIDE ================= */
+
+aside {
+    grid-area: aside;
+
+    background-color: #7bc6eb;
+    border-radius: 3px;
+
+    padding: 15px;
+
+    align-self: stretch;
+}
+
+aside h3 {
+    margin: 0 0 15px 0;
+    font-size: 16px;
+}
+
+aside form {
+    font-size: 14px;
+}
+
+aside label {
+    font-size: 14px;
+}
+
+
+/* ================= INPUT ================= */
+
+aside input[type="text"],
+aside input[type="email"],
+aside input[type="password"],
+aside input[type="tel"],
+aside select {
+    width: 100%;
+    height: 34px;
+
+    margin: 5px 0 10px 0;
+    padding: 5px 8px;
+
+    border: 1px solid #ccc;
+    border-radius: 3px;
+
+    background-color: white;
+}
+
+
+/* ================= RADIO / CHECKBOX ================= */
+
+aside input[type="radio"],
+aside input[type="checkbox"] {
+    width: auto;
+    height: auto;
+
+    margin-right: 5px;
+}
+
+
+/* ================= BUTTON ================= */
+
+aside button {
+    width: 100%;
+    height: 38px;
+
+    margin-top: 10px;
+
+    border: none;
+    border-radius: 3px;
+
+    background-color: darkblue;
+    color: white;
+
+    cursor: pointer;
+}
+
+aside button:hover {
+    background-color: #000060;
+}
+
+
+/* ================= FORM HINT ================= */
+
+.form-hint {
+    display: block;
+
+    margin-top: 10px;
+
+    font-size: 11px;
+    color: #777;
+}
+
+
+
+
+footer {
+    grid-area: footer;
+
+    height: 100px;
+
+    overflow: hidden;
+}
+
+footer img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    display: block;
+}
+
+/* ================= PRODUCT ================= */
+
+.product1 {
+    grid-area: home1;
+
+    background-color: #7bc6eb;
+    border-radius: 3px;
+    padding: 12px;
+}
+
+.product2 {
+    grid-area: home2;
+
+    background-color: #7bc6eb;
+    border-radius: 3px;
+    padding: 12px;
+}
+
+.product1 h1 {
+    margin: 0 0 15px 0;
+    font-size: 24px;
+}
+
+.product1 p {
+    margin: 0 0 15px 0;
+    font-size: 16px;
+}
+
+.product2 h2 {
+    margin: 0 0 15px 0;
+    font-size: 22px;
+}
+
+.product2 p {
+    margin: 0 0 15px 0;
+    font-size: 16px;
+}
+
+.product1 img,
+.product2 img {
+    width: 100%;
+    max-width: 520px;
+    height: auto;
+    display: block;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
